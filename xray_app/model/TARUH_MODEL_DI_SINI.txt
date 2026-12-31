@@ -1,0 +1,1 @@
+Ekstrak model_web.zip ke folder ini. Isinya: model.weights.h5 dan model_info.json

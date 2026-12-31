@@ -1,0 +1,23 @@
+# Dataset lokal
+/data_test/
+/Notebook-Eksperimen/data/
+
+# Python environments, bytecode, and test/tool caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local settings and secrets
+.env
+.env.*
+!.env.example
+xray_app/.streamlit/secrets.toml
+
+# Build artifacts
+build/
+dist/
