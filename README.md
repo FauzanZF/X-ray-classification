@@ -8,7 +8,6 @@ Dataset berasal dari [Kaggle: Chest X-Ray Dataset (4 Categories)](https://www.ka
 
 ## Isi folder
 - `Notebook-Eksperimen/` - notebook eksperimen dan analisis model; letakkan dataset lokal di `Notebook-Eksperimen/data/` (tidak ikut di-push).
-- `data_test/` — data pengujian lokal (tidak ikut di-push).
 - `Laporan-Eksperimen/` — laporan hasil eksperimen.
 - `xray_app/` — aplikasi demo Streamlit beserta kode dan model yang diperlukan.
 
