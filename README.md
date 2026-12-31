@@ -1,7 +1,7 @@
-# ComVis
+# Xray-Classification
 
 ## Ringkasan
-ComVis adalah proyek eksperimen klasifikasi citra rontgen dada ke empat kelas menggunakan CNN, transfer learning, dan Vision Transformer, dengan demo aplikasi Streamlit.
+Xray-Classification adalah proyek eksperimen klasifikasi citra rontgen dada ke empat kelas menggunakan CNN, transfer learning, dan Vision Transformer, dengan demo aplikasi Streamlit.
 
 ## Dataset
 Dataset berasal dari [Kaggle: Chest X-Ray Dataset (4 Categories)](https://www.kaggle.com/datasets/pritpal2873/chest-x-ray-dataset-4-categories).
